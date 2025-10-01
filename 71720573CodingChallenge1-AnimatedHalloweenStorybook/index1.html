@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spooktacular Storybook</title>
+  <link rel="stylesheet" href="spooktacular.css">
+  <!-- Google spooky fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Eater&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1 class="logo">🎃 Spooktacular Tales</h1>
+    <nav>
+      <a href="#page1">Intro</a>
+      <a href="#page2">Haunted Forest</a>
+      <a href="#page3">Pumpkin Patch</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Page 1 -->
+    <section id="page1" class="page">
+      <div class="hero">
+        <h2>Welcome, Brave Soul...</h2>
+        <p>The night is dark, the spirits are restless. Dare you turn the page?</p>
+
+        <!-- Flying bats -->
+        <img src="bats.png" alt="Flying bats" class="bats">
+        <img src="bats.png" alt="Flying bats" class="bats" style="animation-delay:2s; top:100px;">
+        <img src="bats.png" alt="Flying bats" class="bats" style="animation-delay:4s; top:180px;">
+
+        <div class="pager">
+          <a href="#page2">Next ➡️</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 2 -->
+    <section id="page2" class="page">
+      <h2>🌲 The Haunted Forest</h2>
+      <p>Shadows creep between the twisted trees. Eyes glow in the darkness.</p>
+
+      <img src="haunted_forest.png" alt="Haunted Forest Background" class="bg-img">
+
+      <div class="content-grid">
+        <div class="card">
+          <h3>👻 Ghost</h3>
+          <img src="ghost.png" alt="Ghost" class="ghost">
+        </div>
+        <div class="card">
+          <h3>🐺 Werewolf</h3>
+          <img src="werewolf.png" alt="Werewolf" class="werewolf">
+        </div>
+        <div class="card">
+          <h3>🧟 Zombie</h3>
+          <img src="zombies.png" alt="Zombie" class="zombie">
+        </div>
+      </div>
+
+      <div class="pager">
+        <a href="#page1">⬅️ Back</a>
+        <a href="#page3">Next ➡️</a>
+      </div>
+    </section>
+
+    <!-- Page 3 -->
+    <section id="page3" class="page pumpkin-scene">
+      <div class="overlay">
+        <h2>🎃 Pumpkin Patch</h2>
+        <p>The pumpkins whisper tales of witches, bats, and forgotten spells...</p>
+
+        <div class="gallery">
+          <div class="pumpkin-card"><img src="pumpkins1.png" alt="Pumpkin 1"></div>
+          <div class="pumpkin-card"><img src="pumpkins2.png" alt="Pumpkin 2"></div>
+          <div class="pumpkin-card"><img src="pumpkins3.png" alt="Pumpkin 3"></div>
+        </div>
+
+        <div class="pager">
+          <a href="#page2">⬅️ Back</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Spooktacular Storybook | “Enter if you dare...”</p>
+  </footer>
+
+</body>
+</html>
